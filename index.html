@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Título da aba -->
+  <title>Atrativos Turísticos - Rio de Janeiro</title>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" type="text/css" href="estilo.css">
+
+  <!--
+    CITAÇÃO DE USO DE INTELIGÊNCIA ARTIFICIAL
+    IA utilizada: Claude
+    Forma de uso: A IA auxiliou na criação da estrutura HTML,
+    organização do layout em colunas com Flexbox, definição
+    do CSS (efeitos hover, cards, responsividade).
+    O conteúdo foi revisado e adaptado por mim.
+  -->
+
+  <!-- CSS interno: estilo exclusivo do cabeçalho com gradiente -->
+  <style>
+    header {
+      background: linear-gradient(135deg, #0d3b66 60%, #1565c0 100%);
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Cabeçalho com CSS INLINE aplicado no subtítulo -->
+  <header>
+    <h1>Rio de Janeiro</h1>
+    <p style="font-size: 1.1em; font-style: italic; margin-top: 4px;">
+      A Cidade Maravilhosa - Conheça seus principais atrativos turísticos
+    </p>
+  </header>
+
+
+  <!-- Container Flexbox com os 6 cards de atrativos -->
+  <div class="container">
+
+    <!-- ATRATIVO 1 -->
+<div class="card" id="natureza">
+  <div class="card-img-wrapper">
+    <img src="img/cristo.jpg" alt="Cristo Redentor" style="width:100%; height:200px; object-fit:cover;">
+  </div>
+  <div class="card-body">
+    <span class="badge">Monumento</span>
+    <h2>Cristo Redentor</h2>
+    <p>Um dos cartões-postais mais famosos do mundo...</p>
+  </div>
+</div>
+
+<!-- ATRATIVO 2 -->
+<div class="card">
+  <div class="card-img-wrapper">
+    <img src="img/pdeacucar.jpg" alt="Pão de Açúcar" style="width:100%; height:200px; object-fit:cover;">
+  </div>
+  <div class="card-body">
+    <span class="badge">Natureza</span>
+    <h2>Pão de Açúcar</h2>
+    <p>Com 396 metros de altitude...</p>
+  </div>
+</div>
+
+<!-- ATRATIVO 3 -->
+<div class="card" id="praias">
+  <div class="card-img-wrapper">
+    <img src="img/copacabana.jpg" alt="Praia de Copacabana" style="width:100%; height:200px; object-fit:cover;">
+  </div>
+  <div class="card-body">
+    <span class="badge">Praia</span>
+    <h2>Praia de Copacabana</h2>
+    <p>Uma das praias mais famosas do mundo...</p>
+  </div>
+</div>
+
+<!-- ATRATIVO 4 -->
+<div class="card" id="cultura">
+  <div class="card-img-wrapper">
+    <img src="img/escadaria.png" alt="Escadaria Selarón" style="width:100%; height:200px; object-fit:cover;">
+  </div>
+  <div class="card-body">
+    <span class="badge">Cultura</span>
+    <h2>Escadaria Selarón</h2>
+    <p>Criada pelo artista chileno Jorge Selarón...</p>
+  </div>
+</div>
+
+<!-- ATRATIVO 5 -->
+<div class="card">
+  <div class="card-img-wrapper">
+    <img src="img/jardim.jpg" alt="Jardim Botânico" style="width:100%; height:200px; object-fit:cover;">
+  </div>
+  <div class="card-body">
+    <span class="badge">Natureza</span>
+    <h2>Jardim Botânico</h2>
+    <p>Fundado em 1808 por Dom João VI...</p>
+  </div>
+</div>
+
+<!-- ATRATIVO 6 -->
+<div class="card" id="historia">
+  <div class="card-img-wrapper">
+    <img src="img/maracana.jpg" alt="Maracanã" style="width:100%; height:200px; object-fit:cover;">
+  </div>
+  <div class="card-body">
+    <span class="badge">Esporte</span>
+    <h2>Estádio do Maracanã</h2>
+    <p>Um dos estádios de futebol mais famosos do mundo...</p>
+  </div>
+</div>
